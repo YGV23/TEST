@@ -1,0 +1,8 @@
+{
+  "name": "A6 Public Resource Hub",
+  "description": "A modern bilingual Arabic/English public resource sharing platform for videos, books, and images with real-time updates and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
